@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "I carried you through three airports and all I got was sand in my zipper and a charger for a phone you don't own."
+LINE = "I carried you through three airports and all I got was sand in my zipper, one wet swimsuit, and a charger for a phone you don't own."
 LIMIT = 160
 
 
